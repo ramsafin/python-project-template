@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-project-template"
+version = "0.1.0"
+description = "A modern Python project template using pyproject.toml and best practices."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+authors = [
+  { name = "Safin Ramil", email = "ramilsafnab1996@gmail.com" }
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=9.0",
+  "ruff>=0.4",
+  "pre-commit>=4.5",
+]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra -q"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+  "E",   # pycodestyle (errors)
+  "F",   # pyflakes
+  "I",   # import sorting
+]
+ignore = [
+  "E501",  # line length (formatter handles this)
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

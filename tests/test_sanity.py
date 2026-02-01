@@ -1,4 +1,4 @@
-def test_import_and_version():
+def test_import_and_version() -> None:
     import package_name
 
     assert hasattr(package_name, "__version__")

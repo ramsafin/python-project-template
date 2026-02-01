@@ -64,6 +64,8 @@ pytest
 ## Linting and Formatting
 
 ```shell
+pyright
+
 ruff check .
 ruff format .
 ```
